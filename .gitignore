@@ -1,4 +1,4 @@
-./*.o
+./**/*.o
 *.md
 .DS_Store
 *.pdf
